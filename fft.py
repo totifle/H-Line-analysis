@@ -124,6 +124,6 @@ for b in range(num_blocks):
     plt.xlabel("Fréquence (MHz)")
     plt.ylabel("Amplitude")
     plt.grid()
-    output_path = os.path.join("sun2out", f"fft_bloc_{b:04d}.png")
+    output_path = os.path.join("sun1", f"fft_bloc_{b:04d}.png")
     plt.savefig(fname=output_path, dpi=150)
     plt.close()
